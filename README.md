@@ -1,6 +1,6 @@
 # Codex-Proxy
 
-> 让 **OpenAI Codex Desktop**（含 Microsoft Store / MSIX 版）与 **Codex CLI**（`codex.exe`）在 Windows 上**不开 TUN 模式、不改系统全局代理、不设开机自启**，直接通过本地代理稳定联网。
+> 让 **OpenAI Codex Desktop**（含 Microsoft Store / MSIX 版）与 **Codex CLI**（`codex.exe`）在 Windows 上**不开 TUN 模式、不改系统全局代理**，直接通过本地代理稳定联网。
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0a84ff?style=flat-square)](https://github.com/hataxin/codex-proxy/releases)
 [![Version](https://img.shields.io/badge/Release-v1.0.0-10a37f?style=flat-square)](https://github.com/hataxin/codex-proxy/releases/tag/v1.0.0)
@@ -12,7 +12,7 @@
 
 ## 核心特性
 
-- **原生图标直启（无需新建桌面图标）**：基于 Windows 官方 `IPackageDebugSettings::EnableDebugging` 挂钩 MSIX 激活，直接点击开始菜单 / 任务栏自带 `ChatGPT` 图标或 `codex://` 链接即自动走代理；内置开机登录续钩任务，电脑重启后自动恢复挂钩（**绝不开机自动打开 Codex**）。
+- **原生图标直启（无需新建桌面图标）**：基于 Windows 官方 `IPackageDebugSettings::EnableDebugging` 挂钩 MSIX 激活，直接点击开始菜单 / 任务栏自带 `ChatGPT` 图标或 `codex://` 链接即自动走代理；内置开机登录续钩任务，电脑重启后自动恢复挂钩。
 - **零注入直启备选（CodexRelay 模式）**：不想注册任何系统挂钩时，可在控制台按 `[2]` 经本机 HTTP / 混合代理端口零注入直接启动 Codex Desktop。
 - **Codex CLI / ACP / MCP 全覆盖**：提供零侵入启动包装器 `cli\codex-proxy.exe`（不污染 stdout，兼容 JSON-RPC / `app-server` / `mcp-server`）以及仅对 `codex*.exe` 激活的 `cli\userenv.dll` 无感侧载垫片。
 - **完整网络协议与本地回环保护**：支持 SOCKS5（含 RFC 1929 认证与 UDP Associate / QUIC）、HTTP CONNECT（含 Basic 认证）、跨进程共享内存 FakeIP（默认 `198.18.0.0/15`）、IPv6 dual-stack 与自定义分流路由；自动放行 `127.0.0.1` / `localhost` / `::1` 与内网网段，保障 OAuth 回调与本地沙箱服务零干扰。

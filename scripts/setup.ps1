@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    Codex-Proxy v1.0.0 融合控制台（原生图标挂钩 + 零注入直启 + CLI + 共享 .env，零开机自启）
+    Codex-Proxy v1.0.0 融合控制台（原生图标挂钩 + 零注入直启 + CLI + 共享 .env）
 #>
 [CmdletBinding()]
 param(
@@ -321,7 +321,7 @@ function Test-CodexBackendHttp([string]$ProxyHost, [int]$Port, [int]$TimeoutMs =
     }
 }
 
-# ---- 零注入直启（CodexRelay 方案融合，不挂钩、不改系统代理、不开机自启） ----
+# ---- 零注入直启（CodexRelay 方案融合，免挂钩、不改系统代理） ----
 function New-RelayStartInfo([string]$ExePath, [int]$Port) {
     $url = "http://127.0.0.1:$Port"
     $psi = New-Object Diagnostics.ProcessStartInfo

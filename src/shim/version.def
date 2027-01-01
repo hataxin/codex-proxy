@@ -1,0 +1,18 @@
+EXPORTS
+    GetFileVersionInfoA=CodexVer_GetFileVersionInfoA
+    GetFileVersionInfoByHandle=CodexVer_GetFileVersionInfoByHandle
+    GetFileVersionInfoExA=CodexVer_GetFileVersionInfoExA
+    GetFileVersionInfoExW=CodexVer_GetFileVersionInfoExW
+    GetFileVersionInfoSizeA=CodexVer_GetFileVersionInfoSizeA
+    GetFileVersionInfoSizeExA=CodexVer_GetFileVersionInfoSizeExA
+    GetFileVersionInfoSizeExW=CodexVer_GetFileVersionInfoSizeExW
+    GetFileVersionInfoSizeW=CodexVer_GetFileVersionInfoSizeW
+    GetFileVersionInfoW=CodexVer_GetFileVersionInfoW
+    VerFindFileA=CodexVer_VerFindFileA
+    VerFindFileW=CodexVer_VerFindFileW
+    VerInstallFileA=CodexVer_VerInstallFileA
+    VerInstallFileW=CodexVer_VerInstallFileW
+    VerLanguageNameA=CodexVer_VerLanguageNameA
+    VerLanguageNameW=CodexVer_VerLanguageNameW
+    VerQueryValueA=CodexVer_VerQueryValueA
+    VerQueryValueW=CodexVer_VerQueryValueW
